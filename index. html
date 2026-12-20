@@ -1,0 +1,144 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Royal Look Salon</title>
+
+<style>
+body {
+  margin: 0;
+  background: #111;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  background: black;
+  text-align: center;
+  padding: 25px;
+  border-bottom: 2px solid gold;
+}
+
+header h1 {
+  color: gold;
+}
+
+nav {
+  text-align: center;
+  padding: 18px 5px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 8px;
+}
+
+.hero {
+  text-align: center;
+  padding: 100px 15px;
+  background: #292116;
+}
+
+.hero h2 {
+  color: gold;
+  font-size: 32px;
+}
+
+.btn {
+  display: inline-block;
+  background: gold;
+  color: black;
+  padding: 12px 22px;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+section {
+  text-align: center;
+  padding: 40px 15px;
+}
+
+h2 {
+  color: gold;
+}
+
+.service {
+  background: #222;
+  border: 1px solid gold;
+  padding: 20px;
+  margin: 15px auto;
+  max-width: 300px;
+  border-radius: 8px;
+}
+
+footer {
+  background: black;
+  text-align: center;
+  padding: 20px;
+  color: gold;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>ROYAL LOOK SALON</h1>
+<p>Look Good | Feel Royal</p>
+</header>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<div class="hero" id="home">
+<h2>WELCOME TO ROYAL LOOK</h2>
+<p>Experience The Royal Style</p>
+<a href="#services" class="btn">Explore Services</a>
+</div>
+
+<section id="about">
+<h2>About Us</h2>
+<p>We provide professional grooming services.</p>
+<p>Your Style Is Our Priority.</p>
+</section>
+
+<section id="services">
+<h2>Our Services</h2>
+
+<div class="service">
+<h3>Haircut</h3>
+<p>Professional Hair Styling</p>
+</div>
+
+<div class="service">
+<h3>Beard Styling</h3>
+<p>Premium Beard Grooming</p>
+</div>
+
+<div class="service">
+<h3>Facial</h3>
+<p>Professional Skin Care</p>
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact Us</h2>
+<p>Visit Royal Look Salon</p>
+<a class="btn" href="https://wa.me/91XXXXXXXXXX">
+Book Appointment
+</a>
+</section>
+
+<footer>
+<p>© 2026 Royal Look Salon</p>
+</footer>
+
+</body>
+</html>
